@@ -65,7 +65,7 @@ class Unoconv extends Container implements DocxConverter
 
 		$this->process = $this->protect(function($cmd)
 		{
-			return new Process($cmd);
+			return new Process($cmd, null, null, null, 0); // override to no timeout instead of default 60 second timeout -RM
 		});
 	}
 
